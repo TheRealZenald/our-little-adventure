@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --font-geist: Arial, Helvetica, sans-serif;
   --cream: #fbf7f2;
   --paper: rgba(255, 253, 250, 0.88);
   --ink: #332522;
