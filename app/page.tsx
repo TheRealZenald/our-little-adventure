@@ -213,7 +213,7 @@ export default function Home() {
                 <p>
                   This little hunt may be over, but I hope our adventure is only just beginning.
                 </p>
-                <p className="signature">Forever yours, <span>♥</span></p>
+                <p className="signature">Forever yours, Daniel <span>♥</span></p>
               </div>
             )}
           </div>
