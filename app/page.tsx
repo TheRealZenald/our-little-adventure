@@ -15,39 +15,93 @@ type Clue = {
 const clues: Clue[] = [
   {
     number: "01",
-    eyebrow: "Where it began",
-    title: "The first little spark",
-    clue: "Find the place where one cup turned into hours, and neither of us was ready to say goodbye.",
-    memory: "I still remember thinking: I hope this never ends.",
-    hint: "It smelled like roasted beans and new beginnings.",
-    answers: ["coffee", "coffee shop", "cafe", "café"],
+    eyebrow: "Our comfort order",
+    title: "The one we always share",
+    clue: "What food do we always end up ordering together?",
+    memory: "Somehow, it always tastes better when we’re sharing it.",
+    hint: "Crispy, cheesy, covered in gravy—and very Canadian.",
+    answers: ["poutine"],
   },
   {
     number: "02",
-    eyebrow: "Our favorite view",
-    title: "The world stood still",
-    clue: "Where did we watch the sky change color while the rest of the city carried on without us?",
-    memory: "That sunset was beautiful. You were better.",
-    hint: "Think water, a well-worn path, and our favorite bench.",
-    answers: ["river", "riverside", "park", "river park"],
+    eyebrow: "Our first real date",
+    title: "Where our story started",
+    clue: "Where did we go on our first official date?",
+    memory: "It felt like an ordinary outing—until it became one of my favorite beginnings.",
+    hint: "We wandered past shops, then stopped at the restaurant with the red bird.",
+    answers: ["mall", "red robin", "red robins", "red robin's", "mall red robin", "mall red robins", "mall, red robins"],
   },
   {
     number: "03",
-    eyebrow: "A quiet chapter",
-    title: "Between the lines",
-    clue: "Look for the place where you chose a story for me—and somehow made it feel like a love letter.",
-    memory: "You always seem to find the words I didn’t know I needed.",
-    hint: "There are shelves, paper, and far too many books to choose from.",
-    answers: ["bookstore", "book shop", "bookshop", "book store"],
+    eyebrow: "A little closer",
+    title: "The first time our hands met",
+    clue: "Where did we first hold hands?",
+    memory: "Such a small moment—and somehow it changed everything.",
+    hint: "A green place whose name begins with a hill.",
+    answers: ["hillside park", "hillside"],
   },
   {
     number: "04",
-    eyebrow: "One perfect night",
-    title: "The scene I replay",
-    clue: "Where did we sit in the dark, share something sweet, and miss half the story talking?",
-    memory: "My favorite part wasn’t on the screen.",
-    hint: "Big screen. Comfy seats. Your hand in mine.",
-    answers: ["cinema", "movie theater", "movie theatre", "theater", "theatre", "movies"],
+    eyebrow: "Something to hold",
+    title: "My first little gift to you",
+    clue: "What was the first gift I gave you?",
+    memory: "A tiny reminder that I was already thinking about you.",
+    hint: "Soft, whiskered, and never needs feeding.",
+    answers: ["cat stuffy", "cat plush", "cat plushie", "stuffed cat", "cat stuffed animal"],
+  },
+  {
+    number: "05",
+    eyebrow: "Made together",
+    title: "Love in the kitchen",
+    clue: "What was the first meal we cooked together?",
+    memory: "A little messy, a little sweet, and completely ours.",
+    hint: "It was pink, fruity, and definitely closer to dessert than dinner.",
+    answers: ["strawberry cake", "strawberry shortcake", "cake"],
+  },
+  {
+    number: "06",
+    eyebrow: "Our first celebration",
+    title: "A day made for love",
+    clue: "What was the first holiday or special occasion we celebrated together?",
+    memory: "The calendar gave it a name. You gave it meaning.",
+    hint: "Hearts, flowers, and the sweetest day in February.",
+    answers: ["valentines", "valentine's", "valentines day", "valentine's day", "valentine day"],
+  },
+  {
+    number: "07",
+    eyebrow: "The day we became us",
+    title: "Our favorite date",
+    clue: "What exact date did our relationship officially begin?",
+    memory: "The day the two of us became something worth celebrating forever.",
+    hint: "The fourth month, right in the middle, in 2026.",
+    answers: ["april 15 2026", "april 15th 2026", "april 15, 2026", "04/15/2026", "4/15/2026", "04/15/26", "4/15/26", "2026-04-15"],
+  },
+  {
+    number: "08",
+    eyebrow: "Worth returning to",
+    title: "Our repeat favorite",
+    clue: "What was the first restaurant we returned to more than once?",
+    memory: "Good food brought us back. Being together made it special.",
+    hint: "Its name sounds like a stylish club for desert plants.",
+    answers: ["cactus club", "cactusclub", "cactus club cafe", "cactus club café"],
+  },
+  {
+    number: "09",
+    eyebrow: "The moment I knew",
+    title: "When my heart chose you",
+    clue: "What were you doing when I fell in love with you?",
+    memory: "You weren’t trying to be perfect. You were simply being you—and I was gone.",
+    hint: "There was music, movement, and one very furry dance partner.",
+    answers: ["dancing with a cat", "dancing with the cat", "dancing and holding a cat", "dancing with cat"],
+  },
+  {
+    number: "10",
+    eyebrow: "The easiest answer",
+    title: "The words at the heart of us",
+    clue: "What three words do I never get tired of saying to you?",
+    memory: "Yesterday, today, tomorrow—and every day after that.",
+    hint: "Eight letters. Three words. Everything I feel for you.",
+    answers: ["i love you", "love you", "i luv you"],
   },
 ];
 
@@ -56,9 +110,7 @@ function normalize(value: string) {
     .toLocaleLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9 ]/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
+    .replace(/[^a-z0-9]/g, "");
 }
 
 export default function Home() {
@@ -128,7 +180,7 @@ export default function Home() {
             <p className="kicker">A little adventure for my favorite person</p>
             <h1>Every place is better <em>with you.</em></h1>
             <p className="intro-copy">
-              I made you a tiny journey through the moments that became ours. Four places. Four memories. One final surprise.
+              I made you a tiny journey through the moments that became ours. Ten memories. Ten little pieces of us. One final surprise.
             </p>
             <button className="primary-button" type="button" onClick={begin}>
               <span>Begin our story</span>
@@ -144,7 +196,7 @@ export default function Home() {
             <p className="kicker">You found every piece</p>
             <h1>But my favorite place is still <em>wherever you are.</em></h1>
             <p className="intro-copy">
-              Every clue led to a place I love. Every place led me back to you.
+              Every clue led to a memory I love. Every memory led me back to you.
             </p>
 
             {!showLetter ? (
