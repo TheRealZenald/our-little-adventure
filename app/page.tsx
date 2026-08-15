@@ -73,8 +73,8 @@ const clues: Clue[] = [
     title: "Our favorite date",
     clue: "What exact date did our relationship officially begin?",
     memory: "The day the two of us became something worth celebrating forever.",
-    hint: "The fourth month, right in the middle, in 2026.",
-    answers: ["april 15 2026", "april 15th 2026", "april 15, 2026", "04/15/2026", "4/15/2026", "04/15/26", "4/15/26", "2026-04-15"],
+    hint: "The fourth month, right in the middle, in 2025.",
+    answers: ["april 15 2025", "april 15th 2025", "april 15, 2025", "04/15/2025", "4/15/2025", "04/15/25", "4/15/25", "2025-04-15"],
   },
   {
     number: "08",
